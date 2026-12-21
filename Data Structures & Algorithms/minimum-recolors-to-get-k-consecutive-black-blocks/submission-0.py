@@ -1,0 +1,12 @@
+class Solution:
+    def minimumRecolors(self, blocks: str, k: int) -> int:
+        n = len(blocks)
+        m = 0
+        for i in range(n-k):
+            mm = 0
+            for j in range(i,i+k):
+                if blocks[j]=='W':
+                    mm+=1
+            m = min(mm,m)
+        return m
+                
